@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mzoxolo Mbini</title>
+<meta name="claude:search" content="Personal website and portfolio of Mzoxolo Mbini, a data and analytics leader and PhD researcher. Styled as a superhero ensemble film poster where each research project is an original caped character. Visitors meet the team, run small image segmentation algorithms on a sample scene, and read the career history and contact links.">
+<meta name="description" content="Mzoxolo Mbini. Head of Data & Analytics at Standard Bank South Africa and PhD researcher at the University of Pretoria.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Extra+Condensed:wght@700;900&family=Saira:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#05262b;--deep:#073a40;--teal:#0f6a6c;--mint:#e6f4ec;--coral:#ff6547}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;background:var(--ink);color:var(--mint);font:17px/1.55 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Extra Condensed",Impact,sans-serif;font-weight:900;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(40px,6vw,60px)}h3{font-size:32px}
+p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}
+.band{padding:clamp(48px,7vw,92px) max(16px,calc((100vw - 1240px)/2),5vw)}
+.lead{margin:12px 0 32px;font-size:18px}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{position:relative;background:linear-gradient(#0a4a50,#178a86 45%,#ffb08c 78%);overflow:hidden}
+nav{position:absolute;z-index:2;top:0;right:0;left:0;display:flex;justify-content:center;gap:4px 26px;flex-wrap:wrap;padding:12px 16px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
+#poster{display:block;height:clamp(400px,64vh,680px);width:100%}
+.bill{position:relative;background:var(--ink);text-align:center;padding:6px 16px 56px}
+.bill h1{font-size:clamp(58px,12vw,150px);line-height:.88;margin-top:-.1em;position:relative}
+.bill p{margin:18px auto 24px;font-size:19px;max-width:56ch}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;margin:4px;font-weight:700;text-decoration:none;background:var(--coral);color:#2a0a04;border:2px solid var(--coral)}
+.go.alt{background:none;color:var(--mint);border-color:var(--mint)}.go:hover{filter:brightness(1.1)}
+.sway{animation:sw 5s ease-in-out infinite alternate;transform-origin:100px 115px}@keyframes sw{to{transform:skewX(-5deg)}}
+.buzz{animation:bz 2.4s ease-in-out infinite alternate}.buzz.b{animation-delay:-1.2s;animation-duration:3.1s}@keyframes bz{from{transform:translate(-3px,2px)}to{transform:translate(4px,-4px)}}
+</style>
+<header class="top">
+<nav><a href="#team">The team</a><a href="#mission">Mission</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
+<svg id="poster" viewBox="-700 -95 2600 715" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Seven original masked heroes standing together on a rooftop at sunrise, with a city skyline behind them"></svg>
+<div class="bill"><h1>Mzoxolo Mbini</h1>
+<p>Head of Data &amp; Analytics at Standard Bank South Africa, and PhD researcher in computer science at the University of Pretoria. I build algorithms that design other algorithms.</p>
+<a class="go" href="#team">Meet the team</a><a class="go alt" href="#career">See my career</a></div>
+</header>
+
+<style>
+#team{background:var(--mint);color:var(--ink)}
+.cast{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px}
+.cast article{display:flex;flex-direction:column}
+.cast svg{display:block;width:100%;height:290px;background:var(--c)}
+.cast h3{margin:16px 0 6px}.cast p{flex:1}
+.cast a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;overflow-wrap:anywhere}
+.cast .boss{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;background:var(--ink);color:var(--mint)}
+.boss svg{height:100%;min-height:360px}.boss div{padding:clamp(22px,4vw,52px);align-self:center}.boss h3{font-size:clamp(40px,5vw,56px);margin-top:0}
+@media(max-width:860px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cast,.cast .boss{grid-template-columns:minmax(0,1fr)}.boss svg{min-height:300px;height:300px}}
+</style>
+<section id="team" class="band"><h2>The team</h2>
+<p class="lead">Every hero here is a real research project. Mostly they split images into meaningful regions, and each has its own way of doing it.</p>
+<div class="cast">
+<article class="boss"><svg data-h="architect" style="--c:#178a86"></svg><div><h3>The Architect</h3><p>The code behind my thesis. A high-level algorithm designs a classical segmentation method, and the result is compared with the same method set up by design of experiments. It covers thresholding, watershed, edge detection and region growing on four hyperspectral scenes.</p><a href="https://github.com/mzoxolombini/hsi-automated-design">hsi-automated-design</a></div></article>
+<article><svg data-h="grower" style="--c:#7a3b1d"></svg><h3>The Grower</h3><p>A large language model rewrites a region-growing pipeline as Python code inside an evolutionary loop. All 40 prompts and replies are in the repo.</p><a href="https://github.com/mzoxolombini/LLM-region-growing">LLM-region-growing</a></article>
+<article><svg data-h="edge" style="--c:#ff6547"></svg><h3>The Edge</h3><p>ILS-HED picks classical edge detectors and fuses them with Holistically-Nested Edge Detection, without retraining the backbone.</p><a href="https://github.com/mzoxolombini/hyper-hed">hyper-hed</a></article>
+<article><svg data-h="watershed" style="--c:#bfe3ea"></svg><h3>The Watershed</h3><p>A genetic algorithm with dependency-aware encoding, tuning watershed segmentation of hyperspectral images.</p><a href="https://github.com/mzoxolombini/hsi-dependency-aware">hsi-dependency-aware</a></article>
+<article><svg data-h="threshold" style="--c:#f3a9bd"></svg><h3>The Threshold</h3><p>Ten bio-inspired and hybrid algorithms for multilevel thresholding, comparing single-point and multipoint search.</p><a href="https://github.com/mzoxolombini/auto-design-multi-level-threshold">auto-design-multi-level-threshold</a></article>
+<article><svg data-h="swarm" style="--c:#073a40"></svg><h3>The Swarm</h3><p>HyPSO is a particle swarm optimiser with a hyper-heuristic controller, for brain MRI segmentation. It needs no training data.</p><a href="https://github.com/mzoxolombini/hy-pso-mri">hy-pso-mri</a></article>
+<article><svg data-h="scout" style="--c:#ffd9a0"></svg><h3>The Scout</h3><p>Particle swarm variants for hyperspectral classification, including one that uses reinforcement learning to choose its local search.</p><a href="https://github.com/mzoxolombini/hsi-pso">hsi-pso</a></article>
+</div></section>
+
+<style>
+#mission{background:var(--deep)}
+.lab{display:grid;grid-template-columns:1.5fr 1fr;gap:28px clamp(24px,4vw,56px);align-items:center}
+#scene{display:block;width:100%;aspect-ratio:3/2;image-rendering:pixelated;cursor:crosshair;background:#000}
+.pick{display:grid;gap:10px;margin-bottom:22px}
+.pick button{min-height:52px;padding:8px 18px;text-align:left;font:700 18px Saira,sans-serif;color:var(--mint);background:none;border:2px solid #4b8f8f;cursor:pointer}
+.pick button:hover{border-color:var(--mint)}.pick button[aria-pressed=true]{background:var(--coral);border-color:var(--coral);color:#2a0a04}
+#found{font:900 40px/1 "Saira Extra Condensed",Impact,sans-serif;margin-bottom:8px}
+.note{font-size:14px;margin-top:10px;color:#b9d8d2}
+@media(max-width:760px){.lab{grid-template-columns:minmax(0,1fr)}.pick{grid-template-columns:1fr 1fr}}
+</style>
+<section id="mission" class="band"><h2>Send one on a mission</h2>
+<p class="lead">Same scene, four ways to split it up. Pick a hero and watch.</p>
+<div class="lab"><div><canvas id="scene" width="150" height="100" role="img" aria-label="Aerial-style scene of fields being segmented by the chosen algorithm"></canvas>
+<p class="note">Made-up scene and simplified versions of each method, running in your browser.</p></div>
+<div><div class="pick"><button id="m-grow">The Grower</button><button id="m-edge">The Edge</button><button id="m-water">The Watershed</button><button id="m-thresh">The Threshold</button></div>
+<p id="found" aria-live="polite"></p><p id="how"></p></div></div></section>
+
+<style>
+#career{background:var(--coral);color:#2a0a04}
+.now{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-bottom:44px}.now p{margin-top:8px}
+.when{font-weight:700}
+.line{list-style:none;margin:0;padding:0}
+.line li{display:grid;grid-template-columns:200px minmax(0,1fr) minmax(0,1.5fr);gap:4px 28px;padding:18px 0;border-top:2px solid #2a0a04}
+.line h3{font-size:27px}
+@media(max-width:800px){.now{grid-template-columns:minmax(0,1fr)}.line li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="career" class="band"><h2>Origin story</h2>
+<p class="lead">I started as a software developer in 2007, moved into business analysis, and have worked in analytics since 2012, mostly in banking.</p>
+<div class="now"><article><p class="when">Sep 2024 to now, Johannesburg</p><h3>Head: Data &amp; Analytics, Standard Bank South Africa</h3><p>I lead data and analytics strategy with a team of data engineers, data scientists and analysts. I also oversee data governance, and machine learning work in areas like credit, risk and customer experience.</p></article>
+<article><p class="when">Feb 2022 to Aug 2024, Johannesburg</p><h3>Head of Business Intelligence, FNB South Africa</h3><p>Led BI platforms and analytic modelling, including executive and board reporting. Designed a business scorecard framework to support strategic decisions.</p></article></div>
+<ul class="line">
+<li><span class="when">Aug 2021 to Feb 2022</span><h3>Business Intelligence Manager, FNB</h3><p>Set up data governance policies, built data warehouses and marts, and deployed predictive models.</p></li>
+<li><span class="when">Feb 2018 to Jan 2021</span><h3>Senior Analytics Manager, Absa Group</h3><p>Led the data analytics and data warehousing departments, covering marketing, sales and operations.</p></li>
+<li><span class="when">Aug 2015 to Jan 2018</span><h3>Data Science Manager, Accenture Digital</h3><p>Advised clients on digital operations and analytics, and managed onshore and offshore teams.</p></li>
+<li><span class="when">2007 to 2015</span><h3>Earlier roles</h3><p>Business Analytics Manager at ITHUBA Holdings, Senior Analytics Specialist at IBM, Senior Systems Analyst at First National Bank, Business Analyst at Discovery Health, Software Developer at Powertech IST.</p></li>
+</ul></section>
+
+<style>
+#training{background:var(--mint);color:var(--ink)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px}
+dl{margin:22px 0 0}dt{font-weight:700;margin-top:14px}dd{margin:0}
+footer{background:var(--ink)}footer h2{margin-bottom:12px}footer .go{margin:22px 8px 0 0}
+.fine{margin-top:44px;font-size:14px;color:#a9c9c4}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="training" class="band"><div class="two">
+<div><h2>Training</h2><dl>
+<dt>PhD, Computer Science</dt><dd>University of Pretoria, being finalised. Thesis: Automated Design of Hyperspectral Image Segmentation</dd>
+<dt>Master of Information Technology, Data Science</dt><dd>University of Pretoria, 2022</dd>
+<dt>Diploma, Business Analysis</dt><dd>Faculty Training Institute, 2009</dd>
+<dt>MSc, Applied Statistics</dt><dd>University of Fort Hare, 2008</dd>
+<dt>BSc Honours, Applied Statistics</dt><dd>University of Fort Hare, 2005</dd>
+<dt>BSc, Mathematics and Computer Science</dt><dd>University of Fort Hare, 2004</dd></dl></div>
+<div><h2>Equipment</h2><dl>
+<dt>Languages</dt><dd>Python, Java, R</dd>
+<dt>Imaging and machine learning</dt><dd>NumPy, SciPy, scikit-learn, scikit-image, PyTorch</dd>
+<dt>Optimisation</dt><dd>GA, PSO, ABC, ILS, differential evolution, SMAC</dd>
+<dt>Experiment design and statistics</dt><dd>Taguchi arrays, Wilcoxon signed-rank, Mann-Whitney U</dd>
+<dt>Also on GitHub</dt><dd><a href="https://github.com/mzoxolombini/optimisation-hed-slr">A systematic review of HED</a> covering 48 studies, and <a href="https://github.com/mzoxolombini/MIT805-Part2">MapReduce in Java</a> on an eCommerce dataset</dd></dl></div>
+</div></section>
+
+<footer id="contact" class="band"><h2>Get in touch</h2>
+<p>I'm based in Pretoria, South Africa. LinkedIn is the best place to reach me.</p>
+<a class="go" href="https://www.linkedin.com/in/mzoxolo-mbini-98427121">LinkedIn</a><a class="go alt" href="https://github.com/mzoxolombini">GitHub</a><a class="go alt" href="https://orcid.org/0009-0009-2181-5296">ORCID</a>
+<p class="fine">© 2026 Mzoxolo Mbini. All characters on this page are original.</p></footer>
+
+<script>
+{
+// ---------- heroes: each is drawn in a 200 x 400 box, feet at y=400, light from the right ----------
+const arm=(d,c,l,w=21)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"/><path d="${d}" transform="translate(4 -2)" fill="none" stroke="${l}" stroke-width="${w*.3}" stroke-linejoin="round" stroke-linecap="round"/>`;
+const TOR='M58 112Q100 94 142 112L128 178L123 236Q100 246 77 236L72 178Z',LEG='M77 228L66 398H93L100 262L107 398H134L123 228Z';
+const body=(c,s,l,b)=>`<path d="${LEG}" fill="${c}"/><path d="M77 228L66 398H80L92 250ZM102 262L107 398H118L112 250Z" fill="${s}"/><path d="M70 330L64 400H95L97 330ZM103 330L105 400H136L130 330Z" fill="${b}"/><path d="${TOR}" fill="${c}"/><path d="M58 112Q78 102 100 100L92 240Q82 239 77 236L72 178Z" fill="${s}"/><path d="M142 112L128 178L123 236L117 239L121 178L130 107Z" fill="${l}"/><path d="M76 222H124V237H76Z" fill="${b}"/>`;
+const rnd=s=>()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const hex=(x,y,r)=>'M'+[0,1,2,3,4,5].map(i=>(x+r*Math.sin(i*Math.PI/3)).toFixed(1)+' '+(y+r*Math.cos(i*Math.PI/3)).toFixed(1)).join('L')+'Z';
+const H={
+architect:()=>`<path class="sway" d="M66 108Q40 200 -8 372Q30 352 56 380Q74 350 96 372L112 106Z" fill="#ff6547"/><path class="sway" d="M66 108Q48 210 30 362L56 380Q70 240 84 108Z" fill="#c93a24"/>`
+ +body('#eef5ef','#a9c4c0','#fff','#0b3c42')+arm('M64 120L38 168L74 210','#dbe8e3','#fff')+arm('M136 120L166 92L160 40','#eef5ef','#fff')
+ +`<path d="M100 122L118 152H82Z" fill="none" stroke="#ff6547" stroke-width="6"/><path d="M90 84H110V106H90Z" fill="#a9c4c0"/><path d="M78 56Q78 30 100 30Q122 30 122 56L116 86Q100 98 84 86Z" fill="#eef5ef"/><path d="M78 56Q78 30 100 30L98 93Q90 91 84 86Z" fill="#b9d0cb"/><path d="M80 56H121L118 70H83Z" fill="#073a40"/><path d="M96 34L104 4L112 34Z" fill="#ff6547"/>
+ <g stroke="#fff3c9" stroke-width="3" fill="#fff3c9"><path fill="none" d="M160 24L136 -8M160 24L166 -22M160 24L194 0M136 -8L166 -22L194 0"/><circle cx="160" cy="24" r="8"/><circle cx="136" cy="-8" r="6"/><circle cx="166" cy="-22" r="6"/><circle cx="194" cy="0" r="6"/></g>`,
+grower:()=>{let h='';for(let r=0;r<8;r++)for(let c=0;c<6;c++)h+=`<path d="${hex(52+c*21+(r%2)*10.5,112+r*18,10)}" fill="${['#f4bd3c','#ffd773','#d9952a'][(r*2+c)%3]}"/>`;
+ return `<defs><clipPath id="ID"><path d="M34 112Q100 86 166 112L146 190L138 244H62L54 190Z"/></clipPath></defs><path d="M64 236L48 398H92L100 280L108 398H152L136 236Z" fill="#a8661b"/><path d="M50 340L44 400H94L96 340ZM104 340L106 400H156L150 340Z" fill="#4b210f"/><path d="M34 112Q100 86 166 112L146 190L138 244H62L54 190Z" fill="#a8661b"/><g clip-path="url(#ID)">${h}<path d="M30 90H78V250H30Z" fill="#6b3410" opacity=".35"/></g>`
+ +arm('M42 124L16 182L26 232','#d9952a','#ffd773',32)+arm('M158 124L184 182L174 232','#f4bd3c','#ffe39b',32)
+ +`<path d="${hex(26,248,24)}" fill="#d9952a"/><path d="${hex(174,248,24)}" fill="#ffd773"/><path d="${hex(100,70,33)}" fill="#f4bd3c"/><path d="M100 37L71.400 53.500V86.500L100 103Z" fill="#c9841f"/><path d="M80 64H94V72H80ZM106 64H120V72H106Z" fill="#3a1608"/>`},
+edge:()=>`<g fill="#0a1f2a" stroke="#fff" stroke-width="3.500" stroke-linejoin="miter"><path class="sway" d="M80 112L150 120L196 300L150 280L138 340L104 240Z"/><path d="M80 226L62 398H86L100 268L120 398H146L120 226Z"/><path d="M66 110L100 100L134 110L118 176L122 236H78L82 176Z"/><path d="M68 112L30 160L58 214L68 204L50 162L80 136Z"/><path d="M132 112L160 168L140 224L128 216L142 170L120 138Z"/><path d="M100 20L124 52L112 88L100 98L88 88L76 52Z"/><path d="M52 200L64 216L-6 330Z"/></g><path d="M78 56L98 64V72L82 66ZM122 56L102 64V72L118 66Z" fill="#fff"/><path d="M82 120L100 150L118 120M100 150V226" fill="none" stroke="#fff" stroke-width="3"/>`,
+watershed:()=>`<path class="sway" d="M70 104Q30 200 10 330Q0 390 40 384Q70 376 92 394Q130 410 160 386Q200 372 184 320Q160 200 130 104Z" fill="#1b5fa8"/><path d="M66 112Q100 96 134 112Q138 220 158 340Q166 384 132 390Q108 384 92 394Q60 402 46 380Q38 360 48 320Q64 220 66 112Z" fill="#2f86d6"/><path d="M66 112Q82 102 100 101Q84 230 76 396Q56 394 46 380Q38 360 48 320Q64 220 66 112Z" fill="#1f69b4"/><g fill="none" stroke="#c9ecff" stroke-width="5" stroke-linecap="round"><path d="M116 150Q124 250 142 352M100 190Q104 280 114 366"/></g>`
+ +arm('M66 124L40 176L62 220','#1f69b4','#5fb0ee')+arm('M134 124L172 150L182 108','#2f86d6','#a5daff')
+ +`<path d="M100 8Q134 52 130 80Q126 110 100 110Q74 110 70 80Q66 52 100 8Z" fill="#2f86d6"/><path d="M100 8Q66 52 70 80Q74 110 100 110Q84 80 100 8Z" fill="#1b5fa8"/><ellipse cx="102" cy="78" rx="19" ry="22" fill="#06283f"/><path d="M90 74L99 78L90 81ZM114 74L105 78L114 81Z" fill="#d9f4ff"/><path d="M182 58Q200 82 196 92Q192 102 182 102Q172 102 168 92Q164 82 182 58Z" fill="#c9ecff"/>`,
+threshold:()=>{const s='M100 30Q124 30 122 60L116 88L110 104L144 114L160 230L148 236L150 366L132 368V400H106L100 280L94 400H68V368L50 366L52 236L40 230L56 114L90 104L84 88L78 60Q76 30 100 30Z';
+ return `<defs><clipPath id="ID"><path d="${s}"/></clipPath></defs><g clip-path="url(#ID)"><path d="M0 0H200V108H0Z" fill="#fff4f6"/><path d="M0 108H200V190H0Z" fill="#e8557f"/><path d="M0 190H200V285H0Z" fill="#94244c"/><path d="M0 285H200V400H0Z" fill="#350d22"/><path d="M0 0H86V400H0Z" fill="#350d22" opacity=".22"/><path d="M76 54H124V68H76Z" fill="#350d22"/></g><path d="M66 128L62 226M134 128L138 226" stroke="#350d22" stroke-width="4"/><g fill="#fff4f6"><path d="M80 176V158H88V176ZM92 176V140H100V176ZM104 176V150H112V176ZM116 176V166H124V176Z"/></g>`},
+swarm:()=>{const r=rnd(77);const on=(x,y)=>Math.hypot(x-100,y-62)<27||(y>104&&y<240&&Math.abs(x-100)<44-(y-104)*.14)||(y>=230&&y<400&&Math.abs(Math.abs(x-100)-(12+(y-230)*.12))<13)||(y>108&&y<225&&Math.abs(Math.abs(x-100)-(50+(y-108)*.3))<10);
+ let g=['',''],n=0;while(n<900){const x=r()*200,y=30+r()*370;if(on(x,y)){g[n%2]+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(1.8+r()*3).toFixed(1)}" fill="${x>104?'#c9ffe9':'#4fcbb0'}"/>`;n++}}
+ for(let i=0;i<46;i++){g[i%2]+=`<circle cx="${(150+r()*60-i*.2).toFixed(1)}" cy="${(40+r()*200).toFixed(1)}" r="${(1.500+r()*2.500).toFixed(1)}" fill="#8df0d0"/>`}
+ return `<g class="buzz">${g[0]}</g><g class="buzz b">${g[1]}</g><path d="M86 58L97 63L86 67ZM114 58L103 63L114 67Z" fill="#05262b"/>`},
+scout:()=>`<path class="sway" d="M96 172Q30 150 -30 186Q0 190 -12 210Q40 190 98 196Z" fill="#ff6547"/><path d="M84 270L48 318L62 398H36L34 400H88V384L78 326L116 290ZM106 270L150 304L142 398V400H176V386H164L176 292L128 252Z" fill="#5b3aa6"/><path d="M36 372H80L88 400H34ZM140 372H168L176 400H138Z" fill="#26154f"/><path d="M66 190Q100 174 134 190L128 276Q100 288 78 276Z" fill="#7a55d0"/><path d="M66 190Q82 182 100 181L94 282Q84 280 78 276Z" fill="#5b3aa6"/>`
+ +arm('M72 200L42 236L70 268','#5b3aa6','#9c7df0',18)+arm('M130 200L160 214L142 150','#7a55d0','#c4aeff',18)
+ +`<circle cx="100" cy="146" r="33" fill="#7a55d0"/><path d="M100 113A33 33 0 0 0 100 179Q84 146 100 113Z" fill="#5b3aa6"/><circle cx="88" cy="146" r="13" fill="#ffe9a8" stroke="#26154f" stroke-width="5"/><circle cx="117" cy="146" r="13" fill="#ffe9a8" stroke="#26154f" stroke-width="5"/><path d="M72 176Q100 190 130 176L132 192Q100 206 70 192Z" fill="#ff6547"/>`};
+let uid=0;const draw=k=>H[k]().replaceAll('ID','clip'+uid++);
+
+// poster
+const r=rnd(9);let far='',near='';
+for(let x=-720;x<1920;){const w=34+r()*50,h=70+r()*150;far+=`M${x} 620V${430-h}H${x+w}V620Z`;x+=w+r()*8}
+for(let x=-720;x<1920;){const w=50+r()*70,h=20+r()*110;near+=`M${x} 620V${480-h}H${x+w}V620Z`;x+=w+r()*26}
+let win='';for(let i=0;i<230;i++)win+=`M${(r()*2600-700)|0} ${(440+r()*90)|0}h5v8h-5z`;
+const put=(k,x,y,s,f)=>`<g transform="translate(${x} ${y}) scale(${f?-s:s} ${s}) translate(-100 -400)">${draw(k)}</g>`;
+document.getElementById('poster').innerHTML=`<defs><radialGradient id="sun"><stop offset="0" stop-color="#fff0c4"/><stop offset=".55" stop-color="#ffd59a"/><stop offset="1" stop-color="#ffb98d"/></radialGradient></defs>
+<g fill="#fff0c4" opacity=".16">${[-78,-56,-34,-12,12,34,56,78].map(a=>`<path d="M600 330L520 -1500H680Z" transform="rotate(${a} 600 330)"/>`).join('')}</g>
+<circle cx="600" cy="330" r="235" fill="url(#sun)"/>
+<path d="${far}" fill="#e58a72"/><path d="M262 620V210H270V150H274V210H282V620ZM248 236H296L288 268H256Z" fill="#d97560"/><path d="${near}" fill="#a2473f"/><path d="${win}" fill="#ffd59a"/>
+<path d="M-700 620V566L180 540L380 520H820L1020 540L1900 566V620Z" fill="#0c3f45"/><path d="M380 520H820L860 536H340Z" fill="#1c6c6e"/>
+${put('watershed',250,572,.98)}${put('swarm',945,572,1.02)}${put('threshold',382,574,1.06)}${put('grower',812,578,1.12)}${put('architect',600,556,1.22)}${put('edge',487,596,1.08)}${put('scout',708,600,1.02,1)}
+<path d="M-700 620V606L600 600L1900 606V620Z" fill="#05262b"/>`;
+const box={architect:'-70 -40 340 270',scout:'-30 90 260 200',swarm:'-20 14 240 250',grower:'-20 10 240 250',edge:'-20 5 240 250',watershed:'-20 0 240 250',threshold:'-10 10 220 250'};
+document.querySelectorAll('svg[data-h]').forEach(s=>{s.setAttribute('viewBox',box[s.dataset.h]);s.setAttribute('preserveAspectRatio','xMidYMin slice');s.setAttribute('aria-hidden','true');s.innerHTML=draw(s.dataset.h)});
+
+// ---------- the mission: four small segmentation methods on one synthetic scene ----------
+const W=150,Ht=100,N=W*Ht,cv=document.getElementById('scene'),cx=cv.getContext('2d'),img=cx.createImageData(W,Ht);
+const q=rnd(421),S=Array.from({length:13},(_,i)=>({x:q()*W,y:q()*Ht,v:[45,100,155,215][i%4]}));
+const raw=new Float32Array(N);
+for(let i=0;i<N;i++){const x=i%W,y=i/W|0;let b=1e9,v=0;for(const s of S){const d=(x-s.x+4*Math.sin(y/9))**2+(y-s.y+4*Math.sin(x/11))**2;if(d<b){b=d;v=s.v}}raw[i]=v+(q()-.5)*34}
+const nb=i=>{const x=i%W,o=[];if(x)o.push(i-1);if(x<W-1)o.push(i+1);if(i>=W)o.push(i-W);if(i<N-W)o.push(i+W);return o};
+const blur=a=>{const o=new Float32Array(N);for(let i=0;i<N;i++){let s=a[i],n=1;for(const j of nb(i)){s+=a[j];n++}o[i]=s/n}return o};
+const g=blur(blur(blur(raw))),grad=new Float32Array(N);
+for(let i=0;i<N;i++){const x=i%W,y=i/W|0;grad[i]=Math.hypot(g[y*W+Math.min(W-1,x+1)]-g[y*W+Math.max(0,x-1)],g[Math.min(Ht-1,y+1)*W+x]-g[Math.max(0,y-1)*W+x])}
+const PAL=[[255,101,71],[47,134,214],[244,189,60],[232,85,127],[141,240,208],[122,85,208],[255,217,160],[23,138,134],[201,236,255],[148,36,76],[168,102,27]];
+const base=(i,k=1)=>{const v=raw[i]/255;return[(20+200*v)*k,(50+190*v)*k,(55+165*v)*k]};
+const shade=(c,i)=>c.map(v=>v*(.82+raw[i]/255*.25));
+const count=(lab,min)=>{const m={};lab.forEach(l=>m[l]=(m[l]||0)+1);return Object.values(m).filter(n=>n>=min).length};
+function grow(seed){const lab=new Int32Array(N).fill(-1),order=[],col=[];let id=0;
+ const run=s=>{let sum=0,n=0,Q=[s];lab[s]=id;for(let h=0;h<Q.length;h++){const i=Q[h];sum+=g[i];n++;order.push(i);col[i]=shade(PAL[id%PAL.length],i);for(const j of nb(i))if(lab[j]<0&&Math.abs(g[j]-sum/n)<24){lab[j]=id;Q.push(j)}}id++};
+ run(seed);for(let i=0;i<N;i++){const s=(i*7919)%N;if(lab[s]<0&&grad[s]<9)run(s)}for(let i=0;i<N;i++)if(lab[i]<0)run(i);
+ return{order,col,n:count(lab,40),t:'regions grown',how:'It plants a seed, then keeps adding neighbours that look alike. Click anywhere on the scene to choose where it starts.'}}
+function edge(){const order=[],col=[];let n=0;for(let x=0;x<W;x++)for(let y=0;y<Ht;y++){const i=y*W+x,e=grad[i]>17;n+=e;order.push(i);col[i]=e?[255,255,255]:base(i,.28)}
+ return{order,col,n,t:'edge pixels',how:'It looks for places where brightness changes fast, and marks the border.'}}
+function water(){const lab=new Int32Array(N).fill(-1),order=[],col=[],B=Array.from({length:256},()=>[]);let id=0;
+ for(let s=0;s<N;s++)if(lab[s]<0&&grad[s]<9){const Q=[s];lab[s]=id;for(let h=0;h<Q.length;h++)for(const j of nb(Q[h]))if(lab[j]<0&&grad[j]<9){lab[j]=id;Q.push(j)}if(Q.length<40){Q.forEach(i=>lab[i]=-2);continue}for(const i of Q)B[Math.min(255,grad[i]|0)].push(i);id++}
+ for(let i=0;i<N;i++)if(lab[i]===-2)lab[i]=-1;
+ for(let l=0;l<256;l++)for(let h=0;h<B[l].length;h++){const i=B[l][h];order.push(i);col[i]=shade(PAL[(lab[i]*3+1)%PAL.length],i);for(const j of nb(i))if(lab[j]<0){lab[j]=lab[i];B[Math.max(l,Math.min(255,grad[j]|0))].push(j)}}
+ return{order,col,n:id,t:'basins flooded',how:'It treats the scene as a landscape and floods the valleys. Where two pools meet, that is a border.'}}
+function thresh(){let c=[30,90,150,220];for(let k=0;k<20;k++){const s=[0,0,0,0],n=[0,0,0,0];g.forEach(v=>{let b=0;for(let j=1;j<4;j++)if(Math.abs(v-c[j])<Math.abs(v-c[b]))b=j;s[b]+=v;n[b]++});c=c.map((v,j)=>n[j]?s[j]/n[j]:v)}
+ const T=[[53,13,34],[148,36,76],[232,85,127],[255,244,246]],col=[],idx=[...g.keys()].sort((a,b)=>g[a]-g[b]);for(const i of idx){let b=0;for(let j=1;j<4;j++)if(Math.abs(g[i]-c[j])<Math.abs(g[i]-c[b]))b=j;col[i]=T[b]}
+ return{order:idx,col,n:4,t:'brightness bands',how:'It cuts the brightness range into bands and sorts every pixel into one of them, darkest first.'}}
+const set=(i,c)=>{img.data[i*4]=c[0];img.data[i*4+1]=c[1];img.data[i*4+2]=c[2];img.data[i*4+3]=255};
+const M={grow:()=>grow(50*W+75),edge,water,thresh},still=matchMedia('(prefers-reduced-motion:reduce)');let job=0;
+function play(k,res,now){const me=++job;for(const b in M)document.getElementById('m-'+b).setAttribute('aria-pressed',b===k);
+ for(let i=0;i<N;i++)set(i,base(i));document.getElementById('how').textContent=res.how;
+ const f=document.getElementById('found'),end=()=>f.textContent=res.n.toLocaleString('en-ZA')+' '+res.t;let p=0;
+ const step=()=>{if(me!==job)return;const e=now||still.matches?N:Math.min(N,p+110);for(;p<e;p++)set(res.order[p],res.col[res.order[p]]);cx.putImageData(img,0,0);if(p<N)requestAnimationFrame(step);else end()};
+ f.textContent='Working…';step()}
+for(const k in M)document.getElementById('m-'+k).addEventListener('click',()=>play(k,M[k]()));
+cv.addEventListener('click',e=>{const b=cv.getBoundingClientRect(),x=Math.min(W-1,Math.max(0,(e.clientX-b.left)/b.width*W|0)),y=Math.min(Ht-1,Math.max(0,(e.clientY-b.top)/b.height*Ht|0));play('grow',grow(y*W+x))});
+play('grow',M.grow(),true);
+}
+</script></body></html>

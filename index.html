@@ -30,7 +30,8 @@ p{margin:0;max-width:66ch}a{color:inherit;text-underline-offset:4px}
 .top{position:relative;background:linear-gradient(#0a4a50,#178a86 45%,#ffb08c 78%);overflow:hidden}
 nav{position:absolute;z-index:2;top:0;right:0;left:0;display:flex;justify-content:center;gap:4px 26px;flex-wrap:wrap;padding:12px 16px}
 nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decoration:none}nav a:hover{text-decoration:underline}
-#poster{display:block;height:clamp(400px,64vh,680px);width:100%}
+#poster{display:block;height:min(clamp(400px,64vh,680px),55vw);width:100%;overflow:visible}
+@media(max-width:700px){.top{padding-top:52px}}
 .bill{position:relative;background:var(--ink);text-align:center;padding:6px 16px 56px}
 .bill h1{font-size:clamp(58px,12vw,150px);line-height:.88;margin-top:-.1em;position:relative}
 .bill p{margin:18px auto 24px;font-size:19px;max-width:56ch}
@@ -54,7 +55,7 @@ nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decor
 </style>
 <header class="top">
 <nav><a href="#team">The team</a><a href="#mission">Mission</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
-<svg id="poster" viewBox="-700 -95 2600 715" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Seven original masked heroes standing together on a rooftop at sunrise, with a city skyline behind them"></svg>
+<svg id="poster" viewBox="-700 -95 2600 715" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Twelve original masked heroes standing together on a rooftop at sunrise, with a city skyline behind them"></svg>
 <div class="bill"><h1>Mzoxolo Mbini</h1>
 <p>PhD researcher in computer science at the University of Pretoria. I build algorithms that design other algorithms.</p>
 <a class="go" href="#team">Meet the team</a><a class="go alt" href="#career">See my career</a></div>
@@ -218,6 +219,8 @@ document.getElementById('poster').innerHTML=`<defs><radialGradient id="sun"><sto
 <circle cx="600" cy="330" r="235" fill="url(#sun)"/>
 <path d="${far}" fill="#e58a72"/><path d="M262 620V210H270V150H274V210H282V620ZM248 236H296L288 268H256Z" fill="#d97560"/><path d="${near}" fill="#a2473f"/><path d="${win}" fill="#ffd59a"/>
 <path d="M-700 620V566L180 540L380 520H820L1020 540L1900 566V620Z" fill="#0c3f45"/><path d="M380 520H820L860 536H340Z" fill="#1c6c6e"/>
+<path d="M225 620V492H975V620Z" fill="#145259"/><path d="M215 484H985V498H215Z" fill="#1f7376"/>
+${put('teller',312,488,1)}${put('surveyor',730,488,1.02)}${put('archivist',893,488,1)}${put('messenger',122,574,1.04)}${put('cartographer',1090,576,1.04)}
 ${put('watershed',250,572,.98)}${put('swarm',945,572,1.02)}${put('threshold',382,574,1.06)}${put('grower',812,578,1.12)}${put('architect',600,556,1.22)}${put('edge',487,596,1.08)}${put('scout',708,600,1.02,1)}
 <path d="M-700 620V606L600 600L1900 606V620Z" fill="#05262b"/>`;
 const box={architect:'-70 -40 340 270',scout:'-30 90 260 200',swarm:'-20 14 240 250',grower:'-20 10 240 250',edge:'-20 5 240 250',watershed:'-20 0 240 250',threshold:'-10 10 220 250',messenger:'-26 0 246 262',teller:'-14 8 246 270',cartographer:'-20 5 240 238',archivist:'-20 5 240 262',surveyor:'-30 5 260 262'};

@@ -55,7 +55,7 @@ nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decor
 </style>
 <header class="top">
 <nav><a href="#team">The team</a><a href="#mission">Mission</a><a href="#career">Career</a><a href="#contact">Contact</a></nav>
-<svg id="poster" viewBox="-700 -95 2600 715" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Twelve original masked heroes standing together on a rooftop at sunrise, with a city skyline behind them"></svg>
+<svg id="poster" viewBox="-700 -95 2600 715" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Thirteen original masked heroes standing together on a rooftop at sunrise, with a city skyline behind them"></svg>
 <div class="bill"><h1>Mzoxolo Mbini</h1>
 <p>PhD researcher in computer science at the University of Pretoria. I build algorithms that design other algorithms.</p>
 <a class="go" href="#team">Meet the team</a><a class="go alt" href="#career">See my career</a></div>
@@ -64,7 +64,7 @@ nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decor
 <style>
 #team{background:var(--mint);color:var(--ink)}
 .cast{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 22px}
-.cast article{display:flex;flex-direction:column;grid-column:span 2}.cast article:nth-last-child(-n+2){grid-column:span 3}
+.cast article{display:flex;flex-direction:column;grid-column:span 2}
 .cast svg{display:block;width:100%;height:290px;background:var(--c)}
 .cast h3{margin:16px 0 6px}.cast p{flex:1}
 .cast a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;overflow-wrap:anywhere}
@@ -77,7 +77,7 @@ nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decor
 .cast a:hover .nm,.cast a:hover .tap svg,.cast a:focus-visible .nm,.cast a:focus-visible .tap svg{animation-play-state:paused}
 .cast .boss{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;background:var(--ink);color:var(--mint)}
 .boss>svg{height:100%;min-height:360px}.boss div{padding:clamp(22px,4vw,52px);align-self:center}.boss h3{font-size:clamp(40px,5vw,56px);margin-top:0}
-@media(max-width:860px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}.cast article,.cast article:nth-last-child(-n+2){grid-column:span 1}.cast article:last-child{grid-column:1/-1}}
+@media(max-width:860px){.cast{grid-template-columns:repeat(2,minmax(0,1fr))}.cast article{grid-column:span 1}}
 @media(max-width:560px){.cast,.cast .boss{grid-template-columns:minmax(0,1fr)}.cast article:nth-child(n){grid-column:1/-1}.boss>svg{min-height:300px;height:300px}}
 </style>
 <section id="team" class="band"><h2>The team</h2>
@@ -90,6 +90,7 @@ nav a{display:flex;align-items:center;min-height:44px;font-weight:600;text-decor
 <article><svg data-h="threshold" style="--c:#f3a9bd"></svg><h3>The Threshold</h3><p>Ten bio-inspired and hybrid algorithms for multilevel thresholding, comparing single-point and multipoint search.</p><a href="https://github.com/mzoxolombini/auto-design-multi-level-threshold"><span class="nm">auto-design-multi-level-threshold</span><span class="tap" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M9 3.5a2.5 2.5 0 0 1 5 0V13l7 1.6a3 3 0 0 1 2.3 3.4l-1 6a5 5 0 0 1-5 4.2h-4.600a5 5 0 0 1-4-2L3 18.600a2.200 2.200 0 0 1 3.300-2.900L9 18z" fill="#ff6547" stroke="#05262b" stroke-width="1.600" stroke-linejoin="round"/></svg>Click here to see the code</span></a></article>
 <article><svg data-h="swarm" style="--c:#073a40"></svg><h3>The Swarm</h3><p>HyPSO is a particle swarm optimiser with a hyper-heuristic controller, for brain MRI segmentation. It needs no training data.</p><a href="https://github.com/mzoxolombini/hy-pso-mri"><span class="nm">hy-pso-mri</span><span class="tap" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M9 3.5a2.5 2.5 0 0 1 5 0V13l7 1.6a3 3 0 0 1 2.3 3.4l-1 6a5 5 0 0 1-5 4.2h-4.600a5 5 0 0 1-4-2L3 18.600a2.200 2.200 0 0 1 3.300-2.900L9 18z" fill="#ff6547" stroke="#05262b" stroke-width="1.600" stroke-linejoin="round"/></svg>Click here to see the code</span></a></article>
 <article><svg data-h="scout" style="--c:#ffd9a0"></svg><h3>The Scout</h3><p>Memetic particle swarm optimisation for hyperspectral images. A hyper-heuristic sits above the swarm and learns which hill-climbing search to use as it sets the thresholds.</p><a href="https://github.com/mzoxolombini/hsi-hyper-pso"><span class="nm">hsi-hyper-pso</span><span class="tap" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M9 3.5a2.5 2.5 0 0 1 5 0V13l7 1.6a3 3 0 0 1 2.3 3.4l-1 6a5 5 0 0 1-5 4.2h-4.600a5 5 0 0 1-4-2L3 18.600a2.200 2.200 0 0 1 3.300-2.900L9 18z" fill="#ff6547" stroke="#05262b" stroke-width="1.600" stroke-linejoin="round"/></svg>Click here to see the code</span></a></article>
+<article><svg data-h="sorter" style="--c:#3f6b4a"></svg><h3>The Sorter</h3><p>Particle swarms split a hyperspectral image into regions, then a classifier names the land cover. Three swarm methods are tested against baselines that use no swarm.</p><a href="https://github.com/mzoxolombini/pso-hyperspectral-classification"><span class="nm">pso-hyperspectral-classification</span><span class="tap" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M9 3.5a2.5 2.5 0 0 1 5 0V13l7 1.6a3 3 0 0 1 2.3 3.4l-1 6a5 5 0 0 1-5 4.2h-4.600a5 5 0 0 1-4-2L3 18.600a2.200 2.200 0 0 1 3.300-2.900L9 18z" fill="#ff6547" stroke="#05262b" stroke-width="1.600" stroke-linejoin="round"/></svg>Click here to see the code</span></a></article>
 <article><svg data-h="seeker" style="--c:#2c3f8f"></svg><h3>The Seeker</h3><p>k-nearest neighbour mode seeking in R. Every point climbs towards the densest spot nearby, and points that reach the same peak form a cluster.</p><a href="https://github.com/mzoxolombini/mode-seeking"><span class="nm">mode-seeking</span><span class="tap" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M9 3.5a2.5 2.5 0 0 1 5 0V13l7 1.6a3 3 0 0 1 2.3 3.4l-1 6a5 5 0 0 1-5 4.2h-4.600a5 5 0 0 1-4-2L3 18.600a2.200 2.200 0 0 1 3.300-2.900L9 18z" fill="#ff6547" stroke="#05262b" stroke-width="1.600" stroke-linejoin="round"/></svg>Click here to see the code</span></a></article>
 <article><svg data-h="teller" style="--c:#c9d3f5"></svg><h3>The Teller</h3><p>My master's dissertation. Particle swarm optimisation, grammatical evolution and differential evolution tune a neural network that predicts credit card default.</p><a href="https://github.com/mzoxolombini/ann-optimisation"><span class="nm">ann-optimisation</span><span class="tap" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M9 3.5a2.5 2.5 0 0 1 5 0V13l7 1.6a3 3 0 0 1 2.3 3.4l-1 6a5 5 0 0 1-5 4.2h-4.600a5 5 0 0 1-4-2L3 18.600a2.200 2.200 0 0 1 3.300-2.900L9 18z" fill="#ff6547" stroke="#05262b" stroke-width="1.600" stroke-linejoin="round"/></svg>Click here to see the code</span></a></article>
 <article><svg data-h="cartographer" style="--c:#f2c14e"></svg><h3>The Cartographer</h3><p>A systematic review of non-neural computational intelligence for hyperspectral image segmentation. It maps 90 reports on fuzzy systems, swarm intelligence and evolutionary algorithms.</p><a href="https://doi.org/10.5281/zenodo.23606237"><span class="nm">Review data on Zenodo</span><span class="tap" aria-hidden="true"><svg viewBox="0 0 26 30"><path d="M9 3.5a2.5 2.5 0 0 1 5 0V13l7 1.6a3 3 0 0 1 2.3 3.4l-1 6a5 5 0 0 1-5 4.2h-4.600a5 5 0 0 1-4-2L3 18.600a2.200 2.200 0 0 1 3.300-2.900L9 18z" fill="#ff6547" stroke="#05262b" stroke-width="1.600" stroke-linejoin="round"/></svg>Click here to see the data</span></a></article>
@@ -156,7 +157,7 @@ footer{background:var(--ink)}footer h2{margin-bottom:12px}footer .go{margin:22px
 <dt>Imaging and machine learning</dt><dd>NumPy, SciPy, scikit-learn, scikit-image, PyTorch</dd>
 <dt>Optimisation</dt><dd>GA, PSO, ABC, ILS, differential evolution, SMAC</dd>
 <dt>Experiment design and statistics</dt><dd>Taguchi arrays, Wilcoxon signed-rank, Mann-Whitney U</dd>
-<dt>Also on GitHub</dt><dd><a href="https://github.com/mzoxolombini/pso-hyperspectral-classification">Particle swarm variants</a> for hyperspectral classification, including one that uses reinforcement learning, and <a href="https://github.com/mzoxolombini/MIT805-Part2">MapReduce in Java</a> on an eCommerce dataset</dd></dl></div>
+<dt>Also on GitHub</dt><dd><a href="https://github.com/mzoxolombini/MIT805-Part2">MapReduce in Java</a> on an eCommerce dataset</dd></dl></div>
 </div></section>
 
 <footer id="contact" class="band"><h2>Get in touch</h2>
@@ -194,6 +195,10 @@ swarm:()=>{const r=rnd(77);const on=(x,y)=>Math.hypot(x-100,y-62)<27||(y>104&&y<
 scout:()=>`<path class="scarf" d="M96 172Q30 150 -30 186Q0 190 -12 210Q40 190 98 196Z" fill="#ff6547"/><path d="M84 270L48 318L62 398H36L34 400H88V384L78 326L116 290ZM106 270L150 304L142 398V400H176V386H164L176 292L128 252Z" fill="#5b3aa6"/><path d="M36 372H80L88 400H34ZM140 372H168L176 400H138Z" fill="#26154f"/><path d="M66 190Q100 174 134 190L128 276Q100 288 78 276Z" fill="#7a55d0"/><path d="M66 190Q82 182 100 181L94 282Q84 280 78 276Z" fill="#5b3aa6"/>`
  +arm('M72 200L42 236L70 268','#5b3aa6','#9c7df0',18)+arm('M130 200L160 214L142 150','#7a55d0','#c4aeff',18)
  +`<circle cx="100" cy="146" r="33" fill="#7a55d0"/><path d="M100 113A33 33 0 0 0 100 179Q84 146 100 113Z" fill="#5b3aa6"/><circle cx="88" cy="146" r="13" fill="#ffe9a8" stroke="#26154f" stroke-width="5"/><circle cx="117" cy="146" r="13" fill="#ffe9a8" stroke="#26154f" stroke-width="5"/><path d="M72 176Q100 190 130 176L132 192Q100 206 70 192Z" fill="#ff6547"/>`,
+sorter:()=>body('#f3e3c3','#c9b184','#fffaf0','#3a2a45')
+ +['#3fa66b','#f2b632','#d9503f','#3b7dd8','#8a5cc9','#3fa66b','#f2b632','#3b7dd8','#d9503f'].map((c,i)=>`<path d="M${74+i%3*18} ${128+(i/3|0)*18}h15v15h-15z" fill="${c}"/>`).join('')
+ +arm('M64 120L34 162L60 204','#c9b184','#fffaf0')+`<g class="wave">${arm('M136 120L170 116L176 70','#f3e3c3','#fffaf0')}<g transform="translate(0 8)"><path d="M152 44H200V54H152Z" fill="#3a2a45"/><path d="M155 20H175V42H155Z" fill="#3fa66b"/><path d="M178 20H198V42H178Z" fill="#f2b632"/><path class="node b" d="M166 -6H186V16H166Z" fill="#d9503f"/></g></g>`
+ +`<path d="M90 84H110V106H90Z" fill="#c9b184"/><path d="M70 32H130V80L116 94H84L70 80Z" fill="#f3e3c3"/><path d="M70 32H100V94H84L70 80Z" fill="#c9b184"/><path d="M66 50H134V68H66Z" fill="#3a2a45"/><path d="M76 54H92V64H76Z" fill="#3fa66b"/><path d="M108 54H124V64H108Z" fill="#f2b632"/><path d="M70 24H90V32H70Z" fill="#d9503f"/><path d="M90 24H110V32H90Z" fill="#3b7dd8"/><path d="M110 24H130V32H110Z" fill="#8a5cc9"/>`,
 seeker:()=>`<path class="sway" d="M64 108Q40 200 34 318L100 330L116 106Z" fill="#8c2f6b"/>`+body('#b7d63e','#7f9a1f','#e6f59a','#2f3a10')
  +`<path d="M72 206Q80 204 84 172Q88 150 93 172Q97 196 101 176Q106 128 112 176Q116 204 128 206Z" fill="#2f3a10"/><circle class="node" cx="88" cy="156" r="5" fill="#fff"/><circle class="node b" cx="106" cy="138" r="6" fill="#ff6547"/><circle class="node c" cx="121" cy="190" r="4" fill="#fff"/>`
  +arm('M64 120L34 162L60 204','#7f9a1f','#e6f59a')+`<g class="wave"><path d="M172 -22V128" stroke="#fff3cf" stroke-width="7" stroke-linecap="round"/><path d="M175 -20L222 -4L175 14Z" fill="#ff6547"/>${arm('M136 120L168 112L172 62','#b7d63e','#f2fbc4')}</g>`
@@ -226,11 +231,11 @@ document.getElementById('poster').innerHTML=`<defs><radialGradient id="sun"><sto
 <path d="${far}" fill="#e58a72"/><path d="M262 620V210H270V150H274V210H282V620ZM248 236H296L288 268H256Z" fill="#d97560"/><path d="${near}" fill="#a2473f"/><path d="${win}" fill="#ffd59a"/>
 <path d="M-700 620V566L180 540L380 520H820L1020 540L1900 566V620Z" fill="#0c3f45"/><path d="M380 520H820L860 536H340Z" fill="#1c6c6e"/>
 <path d="M225 620V492H975V620Z" fill="#145259"/><path d="M215 484H985V498H215Z" fill="#1f7376"/>
-${put('teller',312,488,1)}${put('surveyor',730,488,1.02)}${put('archivist',893,488,1)}${put('cartographer',1090,576,1.04)}${put('seeker',122,574,1.04)}
+${put('teller',300,488,1)}${put('sorter',442,486,1)}${put('surveyor',730,488,1.02)}${put('archivist',893,488,1)}${put('cartographer',1090,576,1.04)}${put('seeker',122,574,1.04)}
 ${put('watershed',250,572,.98)}${put('swarm',945,572,1.02)}${put('threshold',382,574,1.06)}${put('grower',812,578,1.12)}${put('architect',600,556,1.22)}${put('edge',487,596,1.08)}${put('scout',708,600,1.02,1)}
 <path d="M-700 620V606L600 600L1900 606V620Z" fill="#05262b"/>`;
-const box={seeker:'-36 -30 270 300',architect:'-70 -40 340 270',scout:'-30 90 260 200',swarm:'-20 14 240 250',grower:'-20 10 240 250',edge:'-20 5 240 250',watershed:'-20 0 240 250',threshold:'-10 10 220 250',teller:'-14 8 246 270',cartographer:'-20 5 240 238',archivist:'-20 5 240 262',surveyor:'-30 5 260 262'};
-document.querySelectorAll('svg[data-h]').forEach(s=>{s.setAttribute('viewBox',box[s.dataset.h]);s.setAttribute('preserveAspectRatio','xMidYMin '+(/seeker|teller|cartographer|archivist|surveyor/.test(s.dataset.h)?'meet':'slice'));s.setAttribute('aria-hidden','true');s.innerHTML=draw(s.dataset.h)});
+const box={sorter:'-30 -18 264 288',seeker:'-36 -30 270 300',architect:'-70 -40 340 270',scout:'-30 90 260 200',swarm:'-20 14 240 250',grower:'-20 10 240 250',edge:'-20 5 240 250',watershed:'-20 0 240 250',threshold:'-10 10 220 250',teller:'-14 8 246 270',cartographer:'-20 5 240 238',archivist:'-20 5 240 262',surveyor:'-30 5 260 262'};
+document.querySelectorAll('svg[data-h]').forEach(s=>{s.setAttribute('viewBox',box[s.dataset.h]);s.setAttribute('preserveAspectRatio','xMidYMin '+(/sorter|seeker|teller|cartographer|archivist|surveyor/.test(s.dataset.h)?'meet':'slice'));s.setAttribute('aria-hidden','true');s.innerHTML=draw(s.dataset.h)});
 
 // ---------- the mission: four small segmentation methods on one synthetic scene ----------
 const W=150,Ht=100,N=W*Ht,cv=document.getElementById('scene'),cx=cv.getContext('2d'),img=cx.createImageData(W,Ht);
